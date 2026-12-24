@@ -1,3 +1,5 @@
+[En Construction] [English Version in Construction : README_ENGLISH.md]
+
 # Projet IA — trinôme 10
 
 Dans ce projet de cours, nous avons développé un jeu Python avec Pygame, sur une grille isométrique. C’est un travail de groupe.
