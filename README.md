@@ -2,7 +2,7 @@
 
 Dans ce projet de cours, nous avons développé un jeu Python avec Pygame, sur une grille isométrique. C’est un travail de groupe.
 
-Le point d’entrée propose plusieurs joueurs virtuels : A*, réseau de neurones, réseau PyTorch, puis une combinaison réseau, algorithme génétique et renforcement. Le dépôt contient aussi A*, un algorithme génétique, un réseau, l’apprentissage par renforcement et des tests. Il n’y a pas de README dans le dépôt d’origine.
+Le jeu propose plusieurs joueurs virtuels : A*, réseau de neurones, réseau PyTorch, puis une combinaison réseau, algorithme génétique et renforcement.
 
 ## Langages utilisés
 
@@ -10,34 +10,28 @@ Le point d’entrée propose plusieurs joueurs virtuels : A*, réseau de neurone
 
 ## Images
 
-Textures du jeu :
-
 ![Personnage](docs/qbert.png)
+
+Cette image montre le personnage orange du jeu, avec un long museau et de grands yeux.
 
 ![Tuile initiale](docs/tile_init.png)
 
-![Tuile intermédiaire](docs/tile_inter.png)
-
-![Tuile finale](docs/tile_final.png)
+Cette image montre une case losange rouge, utilisée comme tuile de départ.
 
 ![Balle rouge](docs/red_ball.png)
 
-![Balle rose](docs/pink_ball.png)
+Cette image montre une sphère rouge, un obstacle du plateau.
 
 ![Serpent](docs/snake.png)
 
-![Disque](docs/disque.png)
+Cette image montre un serpent rose, un ennemi du plateau.
 
-![Gauche](docs/left.png)
-
-![Droite](docs/right.png)
+[TO_ADD] capture d’une partie en cours
 
 ## Membres
 
 - Mathurin Mischler
-
 - Tom Pourret
-
 - Sylvain WOZNY
 
 Ce n’est pas un travail solo.
@@ -50,8 +44,8 @@ Ce projet n’est pas vibecodé.
 
 ## Pour lancer
 
-Le moyen de lancement n’est pas encore documenté. Le dépôt contient `main.py` et `requirements.txt`, sans instructions de lancement.
+[TO_ADD] méthode de lancement
 
-## Limites
+## Mise en avant
 
-Ce projet de cours n’est pas présenté comme un axe de spécialisation.
+Le projet compare plusieurs familles d’IA sur le même jeu : recherche de chemin, réseau de neurones et apprentissage.
